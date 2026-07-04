@@ -1,2 +1,2 @@
-# cat_mbti
-고양이 mbti 프로젝트
+# Cat_mbti
+2024.03 ~ 2024.06 / 고양이 mbti
