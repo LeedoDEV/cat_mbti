@@ -1,0 +1,12 @@
+image-0 = https://www.facebook.com/jerryiscat/posts/1129000470819075/?_rdr
+image-1 = https://blog.naver.com/ftv77/223077406568
+image-2 = https://blog.naver.com/67ii7iy/220991780399
+image-3 = https://post.naver.com/viewer/postView.nhn?volumeNo=29747621&memberNo=71068
+image-4 = https://www.animaltoc.com/news/articleView.html?idxno=517
+image-5 = https://hamcz.tistory.com/9
+image-6 = https://www.petmagazine.kr/396
+image-7 = https://pixabay.com/ko/photos/%EA%B3%A0%EC%96%91%EC%9D%B4-%EC%83%B4-%EC%95%A0%EC%99%84-%EB%8F%99%EB%AC%BC-2622252/
+image-8 = https://creators.mypetlife.co.kr/%EB%B2%8C%EB%A0%88%EC%99%80-%EA%B3%A4%EC%B6%A9-%EC%9E%A1%EB%8A%94-%EA%B2%83%EC%9D%84-%EC%A6%90%EA%B8%B0%EB%8A%94-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B8-%EC%88%8F%ED%97%A4%EC%96%B4american-shorthair/
+image-9 = https://post.naver.com/viewer/postView.naver?volumeNo=8259451&memberNo=38005958
+image-10 = https://blog.smartah.co.kr/%EB%A8%BC%EC%B9%98%ED%82%A8-%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%8A%B9%EC%A7%95%EA%B3%BC-%EC%B7%A8%EC%95%BD-%EC%A7%88%EB%B3%91-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0/
+image-11 = https://www.animaltoc.com/news/articleView.html?idxno=591
